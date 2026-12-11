@@ -1,3 +1,8 @@
+> **Moved.** M4 Flask Query is now in the gspc_v2 repository, folder
+> `m4_flaskquery/`: https://github.com/duttong/gspc_v2/tree/main/m4_flaskquery
+> (history included). This repository is archived; make changes there.
+> On the M4 PC, run `gspc_v2\m4_flaskquery\flaskquery.ps1`.
+
 # M4 Flask Query
 
 A small PyQt desktop tool for looking up flask fill metadata by flask number. Given a flask number and an analysis date, it finds the most recent matching flask event in the HATS database and displays the site code, fill date, and pair ID — along with a combined string formatted for quick copy/paste into other tools.
